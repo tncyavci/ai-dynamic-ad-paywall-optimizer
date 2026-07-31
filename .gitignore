@@ -1,0 +1,21 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments & IDE
+.venv/
+venv/
+env/
+.DS_Store
+.vscode/
+.idea/
+
+# Local Streamlit state
+.streamlit/
